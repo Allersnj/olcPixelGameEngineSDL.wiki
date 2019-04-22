@@ -96,7 +96,7 @@ struct SDLSettings
 
 Mostly for advanced SDL users, this is used with SetEngineSDLSettings to configure the flags on initialization of SDL.
 
-##SetEngineSDLSettings
+## SetEngineSDLSettings
 
 ```cpp
 void PixelGameEngine::SetEngineSDLSettings(const SDLSettings& settings)
